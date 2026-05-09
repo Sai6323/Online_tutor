@@ -1,0 +1,11 @@
+<form action="/session_payment_success" method="POST">
+<script src="https://checkout.razorpay.com/v1/checkout.js"
+    data-key="rzp_test_Ry6kUuCToGLHZW"
+    data-amount="{{ order.amount }}"
+    data-currency="INR"
+    data-order_id="{{ order.id }}"
+    data-buttontext="Pay Now"
+    data-name="Online Tutor System"
+    data-theme.color="#0d6efd">
+</script>
+</form>
